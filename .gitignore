@@ -1,0 +1,13 @@
+# Claude Code 快取與個人資料
+*.jsonl
+cache/
+session-env/
+sessions/
+shell-snapshots/
+image-cache/
+paste-cache/
+downloads/
+
+# Python
+__pycache__/
+*.pyc

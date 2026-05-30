@@ -1,0 +1,28 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archives
+*.zip
+.playwright-mcp/
+
+# product-playbook session state
+.product-dev-active
+.product-playbook-progress.md
+.product-context.md
+
+# Python
+__pycache__/
+*.pyc
+
+# Eval run outputs (any *-results.* or smoke-test.* under evals/)
+evals/*-results.json
+evals/*-results.md
+evals/smoke-test.json
+evals/smoke-test.md
